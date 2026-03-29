@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 180 72" role="img" aria-label="LifeWise typographic logo">
+  <title>LifeWise</title>
+  <defs>
+    <style>
+      .v2-label   { fill: #4A6858; }
+      .v2-primary { fill: #1C3828; }
+      .v2-amber   { fill: #C8820A; }
+    </style>
+  </defs>
+
+  <!-- "Life" — small tracked label above the rule -->
+  <text x="2" y="14"
+        font-family="'Fraunces', Georgia, serif"
+        font-size="13"
+        font-weight="600"
+        letter-spacing="0.18em"
+        class="v2-label">Life</text>
+
+  <!-- Amber rule -->
+  <line x1="0" y1="21" x2="178" y2="21"
+        stroke="#C8820A" stroke-width="1.3" stroke-linecap="round"/>
+
+  <!-- "Wise" — dominant, bold italic -->
+  <text x="0" y="65"
+        font-family="'Fraunces', Georgia, serif"
+        font-size="52"
+        font-weight="800"
+        font-style="italic"
+        letter-spacing="-0.025em"
+        class="v2-primary">Wise</text>
+</svg>

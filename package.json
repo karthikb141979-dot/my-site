@@ -1,0 +1,18 @@
+{
+  "name": "lifewise",
+  "version": "1.0.0",
+  "description": "LifeWise — Free life skills education for kids",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js"
+  },
+  "author": "Karth",
+  "license": "ISC",
+  "dependencies": {
+    "dotenv": "^16.4.5",
+    "express": "^4.21.1",
+    "node-fetch": "^2.7.0",
+    "pdf-lib": "^1.17.1"
+  }
+}

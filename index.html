@@ -1,0 +1,1009 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="LifeWise — Free, structured life skills education for kids. Eight subjects. Zero cost. No sign-up required.">
+  <title>LifeWise — Life Skills for Confident Kids</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,600;0,9..144,700;0,9..144,800;1,9..144,400;1,9..144,700&family=DM+Sans:opsz,wght@9..40,300;9..40,400;9..40,500;9..40,600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <!-- ── NAVIGATION ── -->
+  <nav class="nav" id="nav">
+    <div class="nav__inner container">
+      <a href="#" class="nav__logo" aria-label="LifeWise — Home">
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 270 74" aria-hidden="true" focusable="false">
+          <rect x="0" y="4" width="54" height="54" rx="13" fill="#1C3828"/>
+          <path d="M 27,48 C 9,42 9,20 27,9 C 45,20 45,42 27,48 Z" fill="#FEFCF5"/>
+          <line x1="27" y1="11" x2="27" y2="46" stroke="#1C3828" stroke-width="0.9" stroke-linecap="round" opacity="0.22"/>
+          <path d="M 27,24 Q 21,27 16,27" stroke="#1C3828" stroke-width="0.7" fill="none" stroke-linecap="round" opacity="0.18"/>
+          <path d="M 27,34 Q 21,37 16,37" stroke="#1C3828" stroke-width="0.7" fill="none" stroke-linecap="round" opacity="0.18"/>
+          <line x1="27" y1="58" x2="27" y2="65" stroke="#C8820A" stroke-width="2.4" stroke-linecap="round"/>
+          <circle cx="27" cy="68.5" r="2.5" fill="#C8820A"/>
+          <text x="68" y="42" font-family="'Fraunces', Georgia, serif" font-size="28" letter-spacing="-0.025em">
+            <tspan font-weight="800" fill="#1C3828">Life</tspan><tspan font-weight="700" font-style="italic" fill="#C8820A">Wise</tspan>
+          </text>
+        </svg>
+      </a>
+      <ul class="nav__links" id="navLinks">
+        <li><a href="#about">About</a></li>
+        <li><a href="#subjects">Skills</a></li>
+        <li><a href="#donate">Donate</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+      <a href="#subjects" class="btn btn--primary nav__cta">Start Learning</a>
+      <button class="nav__burger" id="navBurger" aria-label="Toggle navigation" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- ── HERO ── -->
+  <section class="hero" id="hero">
+    <div class="hero__bg" aria-hidden="true"></div>
+    <div class="container hero__inner">
+      <div class="hero__content">
+        <div class="hero__tags">
+          <span class="tag">100% Free</span>
+          <span class="tag">No Sign-Up</span>
+          <span class="tag">All Ages</span>
+          <span class="tag">No Ads</span>
+        </div>
+        <h1 class="hero__headline">
+          The skills that build<br>
+          <em>confident</em> kids.<br>
+          <span class="hero__free">Free.</span>
+        </h1>
+        <p class="hero__sub">LifeWise teaches children the eight life skills that school skips — money, decisions, emotions, critical thinking, and more. Structured, clear, and free for every child, everywhere.</p>
+        <div class="hero__actions">
+          <a href="#subjects" class="btn btn--primary btn--lg">Start Learning Free →</a>
+          <a href="#donate" class="btn btn--ghost btn--lg">Fund a Student</a>
+        </div>
+        <p class="hero__footnote">No account needed &nbsp;·&nbsp; Works on any device &nbsp;·&nbsp; No cost, ever</p>
+      </div>
+      <!-- P0-4: Hero card — removed false "Lesson 2/5 · 40% complete" progress UI -->
+      <div class="hero__visual">
+        <div class="hero__card">
+          <div class="hero__card-header">
+            <span class="hero__card-emoji">🧠</span>
+            <div>
+              <div class="hero__card-title">Decision Making</div>
+              <div class="hero__card-meta">Lesson 1 &nbsp;·&nbsp; ~8 min</div>
+            </div>
+          </div>
+          <p class="hero__card-excerpt">"Before choosing between options, make sure you're solving the right problem. 80% of bad decisions are answers to the wrong question."</p>
+          <div class="hero__card-badge">⭐ Builds decisional confidence</div>
+          <button class="hero__card-cta" data-open-lesson="1">Start this lesson →</button>
+        </div>
+        <div class="hero__float hero__float--1" aria-hidden="true">💰</div>
+        <div class="hero__float hero__float--2" aria-hidden="true">⭐</div>
+        <div class="hero__float hero__float--3" aria-hidden="true">❤️</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── STATS BAR ── -->
+  <div class="stats-bar">
+    <div class="container stats-bar__inner">
+      <div class="stat">
+        <span class="stat__num">8</span>
+        <span class="stat__label">Life Skills</span>
+      </div>
+      <div class="stat__divider"></div>
+      <div class="stat">
+        <span class="stat__num">Free</span>
+        <span class="stat__label">Always</span>
+      </div>
+      <div class="stat__divider"></div>
+      <div class="stat">
+        <span class="stat__num">~10</span>
+        <span class="stat__label">Min per lesson</span>
+      </div>
+      <div class="stat__divider"></div>
+      <div class="stat">
+        <span class="stat__num">All</span>
+        <span class="stat__label">Ages Welcome</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- ── ABOUT ── P1-1, P1-2, P1-3: Founder identity, "I" voice, real story -->
+  <section class="about section" id="about">
+    <div class="container about__inner">
+      <div class="about__content reveal">
+        <span class="section-label">Why I built this</span>
+        <h2 class="section-title">Confidence isn't a personality trait. It's a product of understanding.</h2>
+        <p>I'm Karth — a supply chain professional with 25 years of experience in retail and apparel. I spent a career watching what separates people who thrive from those who struggle. It's almost never intelligence. It's almost always the skills nobody taught them.</p>
+        <p>These skills aren't taught in most schools. They're not available to every family. And without them, capable kids spend years feeling behind — not because they aren't smart, but because nobody gave them the foundation.</p>
+        <p>I built LifeWise to give away everything I know. <strong>Free. Structured. For every child, everywhere.</strong></p>
+        <a href="#subjects" class="btn btn--primary">See All Eight Skills →</a>
+      </div>
+      <div class="about__pull reveal reveal--delay">
+        <blockquote class="about__quote">
+          <p>"Knowledge builds confidence. Confidence changes everything."</p>
+        </blockquote>
+        <div class="about__pillars">
+          <div class="pillar">
+            <span class="pillar__icon">📖</span>
+            <div>
+              <strong>Structured lessons</strong>
+              <span>Clear steps, real examples, no fluff</span>
+            </div>
+          </div>
+          <div class="pillar">
+            <span class="pillar__icon">✅</span>
+            <div>
+              <strong>Quizzes that confirm learning</strong>
+              <span>Short, immediate, honest feedback</span>
+            </div>
+          </div>
+          <div class="pillar">
+            <span class="pillar__icon">🌍</span>
+            <div>
+              <strong>Free for every child</strong>
+              <span>No paywalls, no barriers, no exceptions</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── SUBJECTS / SERVICES ── P0-1+P0-2: Cards now open lessons. P1-2: "I teach" -->
+  <section class="subjects section" id="subjects">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-label">What I teach</span>
+        <h2 class="section-title">Eight skills.<br>Eight areas of confidence.</h2>
+        <p class="section-sub">Each subject is a full lesson — clear steps, real-world examples, and a quiz at the end. Click any card to start. No account needed.</p>
+      </div>
+      <div class="subjects__grid" id="subjectsGrid"></div>
+    </div>
+  </section>
+
+  <!-- ── HOW IT WORKS ── P0-3: Step 3 rewritten to match what actually exists -->
+  <section class="how section" id="how">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-label">The process</span>
+        <h2 class="section-title">Three steps.<br>Under 15 minutes per lesson.</h2>
+      </div>
+      <div class="how__steps">
+        <div class="how__step reveal">
+          <div class="how__step-num">01</div>
+          <h3>Choose a skill</h3>
+          <p>No fixed sequence. Start with what's most relevant right now. Every subject stands on its own — pick and learn in any order.</p>
+        </div>
+        <div class="how__connector" aria-hidden="true">→</div>
+        <div class="how__step reveal reveal--delay">
+          <div class="how__step-num">02</div>
+          <h3>Work through the lesson</h3>
+          <p>Four to five clear steps. Plain language. Real-world examples. Written for kids, readable by parents guiding younger children.</p>
+        </div>
+        <div class="how__connector" aria-hidden="true">→</div>
+        <div class="how__step reveal reveal--delay-2">
+          <div class="how__step-num">03</div>
+          <h3>Take the quiz</h3>
+          <p>Each lesson ends with a short question. Correct answers confirmed. Wrong answers explained — not judged. The goal is understanding, not a score.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── DONATE ── P0-5: Real donation path + P0-8: Fixed "no overhead" claim -->
+  <section class="donate section" id="donate">
+    <div class="container donate__inner">
+      <div class="donate__content reveal">
+        <span class="section-label section-label--light">Give more</span>
+        <h2 class="section-title section-title--light">Knowledge is free here.<br>But some children<br>need more.</h2>
+        <p>LifeWise will always be free to use. That's non-negotiable.</p>
+        <p>But free lessons don't pay school fees. Some children are one obstacle away from leaving school entirely. If this platform helped your child, you have the option to help another child stay in theirs.</p>
+        <p><strong>I personally review every contribution and direct it to a student in need. I cover all platform costs myself — your donation goes entirely to the student.</strong></p>
+        <div class="donate__amounts">
+          <p class="donate__amount-label">What your contribution covers:</p>
+          <div class="donate__amount-grid">
+            <div class="donate__amount-item">
+              <span class="donate__amount-num">₹500</span>
+              <span>One month of school materials</span>
+            </div>
+            <div class="donate__amount-item">
+              <span class="donate__amount-num">₹2,000</span>
+              <span>One term of exam fees</span>
+            </div>
+            <div class="donate__amount-item">
+              <span class="donate__amount-num">₹5,000</span>
+              <span>One semester of support</span>
+            </div>
+          </div>
+        </div>
+        <div class="donate__actions">
+          <a href="#contact" class="btn btn--amber btn--lg">Contact Me to Donate →</a>
+          <p class="donate__footnote">I'll respond within 48 hours with payment details and the student's situation.</p>
+        </div>
+      </div>
+      <div class="donate__visual reveal reveal--delay" aria-hidden="true">
+        <div class="donate__card">
+          <div class="donate__card-icon">🎓</div>
+          <h3>Fund one student</h3>
+          <p>Your contribution covers materials, fees, or support costs that keep one child in education when circumstances make it hard to stay.</p>
+          <div class="donate__impact">
+            <span>📚 Stays in school</span>
+            <span>💡 Keeps learning</span>
+            <span>🚀 Moves forward</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- TESTIMONIALS REMOVED — P0-7: Placeholder testimonials deleted. -->
+  <!-- Real testimonials will be added once collected from actual users. -->
+
+  <!-- ── CTA BANNER ── -->
+  <section class="cta-banner">
+    <div class="container cta-banner__inner reveal">
+      <div class="cta-banner__text">
+        <h2>Confidence built now<br>compounds for life.</h2>
+        <p>A child who understands money at 12 makes better decisions at 22. A child who can think critically at 13 is harder to mislead at 30. A child who knows their emotions at 14 has better relationships at 40. The lessons take 15 minutes. The understanding lasts a lifetime.</p>
+      </div>
+      <div class="cta-banner__action">
+        <a href="#subjects" class="btn btn--amber btn--xl">Start Learning Now →</a>
+        <p>Free &nbsp;·&nbsp; No sign-up &nbsp;·&nbsp; All ages</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── CONTACT ── P0-6: Form now uses Formspree (replace YOUR_FORM_ID with real endpoint) -->
+  <section class="contact section" id="contact">
+    <div class="container contact__inner">
+      <div class="contact__info reveal">
+        <span class="section-label">Get in touch</span>
+        <h2 class="section-title">Something missing?<br>Tell me.</h2>
+        <p>If a lesson isn't clear, a subject is missing, or an explanation doesn't land — say so. I read every message. Every valid suggestion is considered.</p>
+        <p>If you'd like to support a student through donation, reach out here and I'll share the details directly.</p>
+        <div class="contact__details">
+          <div class="contact__item">
+            <span>📬</span>
+            <span>hello@lifewise.education</span>
+          </div>
+          <div class="contact__item">
+            <span>⏱️</span>
+            <span>Usually responds within 48 hours</span>
+          </div>
+        </div>
+      </div>
+      <!-- P0-6: action points to Formspree — replace YOUR_FORM_ID before deploying -->
+      <form class="contact__form reveal reveal--delay" id="contactForm"
+            action="https://formspree.io/f/YOUR_FORM_ID" method="POST">
+        <div class="form-group">
+          <label for="name">Your name</label>
+          <input type="text" id="name" name="name" placeholder="e.g. Priya or Parent of Aryan" autocomplete="name">
+        </div>
+        <div class="form-group">
+          <label for="email">Email address</label>
+          <input type="email" id="email" name="email" placeholder="your@email.com" autocomplete="email" required>
+        </div>
+        <div class="form-group">
+          <label for="type">I am a…</label>
+          <select id="type" name="type">
+            <option value="">Select one</option>
+            <option value="parent">Parent</option>
+            <option value="student">Student</option>
+            <option value="teacher">Teacher / Educator</option>
+            <option value="donor">Looking to donate</option>
+            <option value="other">Other</option>
+          </select>
+        </div>
+        <div class="form-group">
+          <label for="message">Message</label>
+          <textarea id="message" name="message" rows="5" placeholder="A suggestion, a question, a missing subject, or a donation enquiry…" required></textarea>
+        </div>
+        <button type="submit" class="btn btn--primary btn--lg btn--full" id="formSubmitBtn">Send Message →</button>
+        <div class="form-success" id="formSuccess" role="alert">
+          <span>✅</span>&nbsp; Message received. I'll read it and get back to you.
+        </div>
+      </form>
+    </div>
+  </section>
+
+  <!-- ── FOOTER ── -->
+  <footer class="footer">
+    <div class="container footer__inner">
+      <div class="footer__brand">
+        <a href="#" class="nav__logo footer__logo" aria-label="LifeWise — Home">
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 270 74" aria-hidden="true" focusable="false">
+            <rect x="0" y="4" width="54" height="54" rx="13" fill="#FEFCF5" opacity="0.15"/>
+            <path d="M 27,48 C 9,42 9,20 27,9 C 45,20 45,42 27,48 Z" fill="#FEFCF5" opacity="0.85"/>
+            <line x1="27" y1="11" x2="27" y2="46" stroke="#1C3828" stroke-width="0.9" stroke-linecap="round" opacity="0.22"/>
+            <path d="M 27,24 Q 21,27 16,27" stroke="#1C3828" stroke-width="0.7" fill="none" stroke-linecap="round" opacity="0.18"/>
+            <path d="M 27,34 Q 21,37 16,37" stroke="#1C3828" stroke-width="0.7" fill="none" stroke-linecap="round" opacity="0.18"/>
+            <line x1="27" y1="58" x2="27" y2="65" stroke="#C8820A" stroke-width="2.4" stroke-linecap="round"/>
+            <circle cx="27" cy="68.5" r="2.5" fill="#C8820A"/>
+            <text x="68" y="42" font-family="'Fraunces', Georgia, serif" font-size="28" letter-spacing="-0.025em">
+              <tspan font-weight="800" fill="#FEFCF5">Life</tspan><tspan font-weight="700" font-style="italic" fill="#C8820A">Wise</tspan>
+            </text>
+          </svg>
+        </a>
+        <p>Free life skills education for every child, everywhere.<br>No logins. No fees. No limits.</p>
+      </div>
+      <nav class="footer__links" aria-label="Footer navigation">
+        <a href="#about">About</a>
+        <a href="#subjects">Skills</a>
+        <a href="#how">How it works</a>
+        <a href="#donate">Donate</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <p class="footer__copy">Built to give knowledge back to society. Free. Always.</p>
+    </div>
+  </footer>
+
+  <!-- ── LESSON MODAL ── P0-1 + P0-2: Full working lesson system -->
+  <div class="lesson-overlay" id="lessonOverlay" role="dialog" aria-modal="true" aria-labelledby="lessonModalTitle">
+    <div class="lesson-modal" id="lessonModal">
+      <button class="lesson-modal__close" id="lessonClose" aria-label="Close lesson">✕</button>
+      <div class="lesson-modal__header">
+        <span class="lesson-modal__emoji" id="lessonEmoji" aria-hidden="true"></span>
+        <div>
+          <div class="lesson-modal__label">Life Skill</div>
+          <h2 class="lesson-modal__title" id="lessonModalTitle"></h2>
+        </div>
+      </div>
+      <div id="lessonContent">
+        <div class="lesson-steps" id="lessonSteps"></div>
+        <div class="lesson-quiz" id="lessonQuiz"></div>
+      </div>
+      <div class="lesson-done" id="lessonDone">
+        <div class="lesson-done__star">⭐</div>
+        <h3>Lesson complete!</h3>
+        <p id="lessonDoneMsg"></p>
+        <button class="btn btn--primary btn--lg" onclick="closeLessonModal()">← Back to all skills</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- ── SCRIPTS ── -->
+  <script>
+    // ─────────────────────────────────────────────
+    // SUBJECT + LESSON DATA
+    // ─────────────────────────────────────────────
+    const subjects = [
+      {
+        emoji: '💰', title: 'Money Skills',
+        confidence: 'Financial confidence', accent: '#C8820A', accentLight: '#FDF3DC',
+        desc: 'Earn, save, spend with intention. The 50-30-20 rule. Why saving is freedom, not sacrifice. Understanding debt before it happens to you.'
+      },
+      {
+        emoji: '🧠', title: 'Decision Making',
+        confidence: 'Decisional confidence', accent: '#1A5FA8', accentLight: '#E0EDFB',
+        desc: 'Pause, define the real problem, think about future-you. Stop reacting and start choosing.'
+      },
+      {
+        emoji: '🗣️', title: 'Communication',
+        confidence: 'Social confidence', accent: '#C8442A', accentLight: '#FDEBE6',
+        desc: 'Say what you mean clearly. Listen to understand. Disagree without damaging a relationship.'
+      },
+      {
+        emoji: '❤️', title: 'Emotional Intelligence',
+        confidence: 'Emotional confidence', accent: '#5E3FA0', accentLight: '#EDE8F7',
+        desc: 'Name what you feel with precision. Understand what others experience. Respond instead of react.'
+      },
+      {
+        emoji: '🏃', title: 'Health Habits',
+        confidence: 'Physical confidence', accent: '#1A7A56', accentLight: '#E0F4ED',
+        desc: 'Sleep, movement, food — the why behind each. Not rules. Reasons. Knowledge that leads to better choices.'
+      },
+      {
+        emoji: '🔍', title: 'Critical Thinking',
+        confidence: 'Intellectual confidence', accent: '#1C3828', accentLight: '#E4EFE8',
+        desc: 'Spot bad information. Question sources. Update your view when evidence says to. Protective in a world of noise.'
+      },
+      {
+        emoji: '⏰', title: 'Time Management',
+        confidence: 'Productive confidence', accent: '#C26010', accentLight: '#FEF0E2',
+        desc: 'Urgent vs. important. Protected focus blocks. Plan the day before life plans it for you.'
+      },
+      {
+        emoji: '🌱', title: 'Kindness & Character',
+        confidence: 'Moral confidence', accent: '#B02858', accentLight: '#FDEAF2',
+        desc: 'Character is built through daily choices, not fixed at birth. What integrity looks like in practice, not just in principle.'
+      }
+    ];
+
+    const lessonData = [
+      // 0 — Money Skills
+      {
+        steps: [
+          { title: 'What is money for?', body: 'Money is a tool — not a goal. It lets you trade your work for things you need. The smartest people treat money as a means, not an end. When money becomes the goal, it stops serving you.' },
+          { title: 'Earning vs. receiving', body: 'Money you earn feels different from money you receive. Earning teaches you what things cost in effort — a skill most people never develop. Even small earned amounts build the right relationship with value.' },
+          { title: 'The 50-30-20 rule', body: 'A simple rule: spend 50% on needs, 30% on wants, save 20%. It works at any income level. Start practising it now, even with pocket money. The habit matters more than the amount.' },
+          { title: 'Why saving matters', body: "Saving isn't about being stingy. It's about future-you having options. Every rupee saved today is a choice you get to make tomorrow. Savings are stored freedom." },
+          { title: 'Good debt vs. bad debt', body: 'Borrowing to build something (education, a business) is different from borrowing to consume. One multiplies your future; the other steals from it. Understand the difference before you ever borrow.' }
+        ],
+        quiz: {
+          q: 'According to the 50-30-20 rule, what percentage should you save?',
+          options: ['10%', '20%', '30%', '50%'],
+          correct: 1
+        }
+      },
+      // 1 — Decision Making
+      {
+        steps: [
+          { title: 'The decision trap', body: "Most bad decisions aren't made with bad information — they're made in a hurry or under emotion. The first skill is knowing when to pause. When you feel rushed into deciding, that's usually the signal to slow down." },
+          { title: 'Define the real problem', body: "Before choosing between options, make sure you're solving the right problem. 80% of bad decisions are answers to the wrong question. Ask: what is actually happening here, and what would actually fix it?" },
+          { title: 'List your options honestly', body: "Write down at least 3 options — even the ones that feel uncomfortable. The option you don't want to consider is often the right one. Forcing yourself to name it gives you real choice." },
+          { title: 'Think about future-you', body: "Ask: 'Will I be glad I made this choice in 10 years?' This one question eliminates most short-term thinking. Future-you has to live with present-you's decisions." },
+          { title: 'Decide and own it', body: "Indecision is also a decision — usually the worst one. Make the call, own the outcome, and learn from what follows. People who can decide clearly are far more effective than people who are always 'thinking about it'." }
+        ],
+        quiz: {
+          q: 'What is the FIRST step in making a good decision?',
+          options: ['Pick the easiest option', 'Ask a friend', 'Pause and define the real problem', 'Go with your gut immediately'],
+          correct: 2
+        }
+      },
+      // 2 — Communication
+      {
+        steps: [
+          { title: 'The listening gap', body: "Most people listen to respond, not to understand. Real listening means you can repeat back what someone said AND why they said it. That's rare. Practise it in every conversation." },
+          { title: 'Say the main thing first', body: "Put your most important point FIRST. Don't make people wait for it. This shows respect for their time and signals confidence in your ideas. If you buried your point, nobody got it." },
+          { title: 'Disagree without fighting', body: "Disagreement is not disrespect. You can say 'I see it differently' without saying 'you're wrong.' The phrasing is the skill — learn to separate the idea from the person holding it." },
+          { title: 'Body language is a second voice', body: "Your posture, eye contact, and tone carry as much meaning as your words. When they contradict each other, people believe your body, not your words. They're always both speaking." }
+        ],
+        quiz: {
+          q: 'When communicating clearly, where should your main point go?',
+          options: ["At the end", "In the middle", "First", "It doesn't matter"],
+          correct: 2
+        }
+      },
+      // 3 — Emotional Intelligence
+      {
+        steps: [
+          { title: 'Feelings are information', body: "Emotions are not weakness — they're data. Anger tells you a boundary was crossed. Fear tells you something matters. Sadness tells you something was lost. Listen to them before acting on them." },
+          { title: 'Name it to tame it', body: "When you can name exactly what you're feeling ('I'm frustrated, not just upset'), you gain control over it. Vague emotions control you. Specific ones you can work with." },
+          { title: 'Empathy is a skill', body: "Empathy isn't feeling what others feel — it's understanding why they feel it. You can disagree with someone and still understand their emotional logic. This makes you far more effective in any relationship." },
+          { title: 'Responding vs. reacting', body: "A reaction is automatic. A response is chosen. The gap between what happens and what you do next is where emotional intelligence lives. That gap can be trained." },
+          { title: 'Asking for help is strength', body: "Recognising that you need support — and asking for it — requires more courage than staying silent. It's one of the highest emotional skills there is. Nobody gets far alone." }
+        ],
+        quiz: {
+          q: "What does 'name it to tame it' mean?",
+          options: ['Give your pet a name', 'Naming your exact emotion helps you manage it', 'Naming problems makes them go away', 'Giving feelings nicknames is fun'],
+          correct: 1
+        }
+      },
+      // 4 — Health Habits
+      {
+        steps: [
+          { title: 'Sleep is not laziness', body: "Sleep is when your brain processes the day, repairs itself, and consolidates memory. 8 hours isn't a luxury — it's minimum maintenance for a functioning mind. Everything else gets harder without it." },
+          { title: 'Movement every day', body: "Exercise doesn't mean the gym. A 20-minute walk changes your brain chemistry. Movement reduces anxiety, improves focus, and gives you energy — for free, immediately, every time." },
+          { title: 'What you eat is information', body: "Food is data your body uses to build cells, regulate mood, and produce energy. Ultra-processed food is noisy, corrupted data. Real food is clean signal. Your choices here compound over years." },
+          { title: 'Mental health is health', body: "Stress, worry, and sadness that persist are not character flaws — they're symptoms that deserve attention, exactly like a fever or a broken bone. Seeking help is not weakness. It's maintenance." }
+        ],
+        quiz: {
+          q: 'How much sleep is considered the minimum for a healthy, functioning brain?',
+          options: ['5 hours', '6 hours', '8 hours', '10 hours'],
+          correct: 2
+        }
+      },
+      // 5 — Critical Thinking
+      {
+        steps: [
+          { title: "Don't believe everything you read", body: "Every piece of information comes from somewhere, with a purpose. Before accepting a claim, ask: Who said this? What do they gain? What's the evidence? This one habit protects you from enormous amounts of manipulation." },
+          { title: 'Opinion vs. fact', body: "Facts can be verified. Opinions cannot. Most arguments — online and offline — are people treating opinions as facts. Spotting the difference is the first move in any clear-headed discussion." },
+          { title: 'Find the source', body: "One headline proves nothing. One study proves little. A pattern of evidence from independent sources starts to become knowledge. Always ask: where did this originally come from?" },
+          { title: 'Logical fallacies 101', body: "'Everyone believes it' is not evidence. 'A causes B' needs more than sequence to prove. Ad hominem means attacking the person, not the argument. These tricks are everywhere — learn them once and you'll spot them forever." },
+          { title: 'Change your mind gracefully', body: "The smartest people change their minds when the evidence says to. Stubbornness isn't strength — it's refusing to learn. Updating your view publicly is a sign of intelligence, not weakness." }
+        ],
+        quiz: {
+          q: "What does 'ad hominem' mean in an argument?",
+          options: ['Using strong evidence', 'Attacking the person instead of their argument', 'Agreeing with the majority', 'Changing your mind quickly'],
+          correct: 1
+        }
+      },
+      // 6 — Time Management
+      {
+        steps: [
+          { title: 'Time is not infinite', body: "You have the same 24 hours as everyone. The difference is what you choose to do — and what you choose NOT to do. The second part is harder. Saying yes to one thing means saying no to something else." },
+          { title: 'Important vs. urgent', body: "Urgent things demand your attention now. Important things shape your future. Most people spend all day on urgent things and never get to important ones. Consciously protecting important work is the skill." },
+          { title: 'Plan the day the night before', body: "Spending 5 minutes each night to write tomorrow's 3 most important tasks removes the cognitive tax of deciding in the morning. Simple. Consistent. Powerful." },
+          { title: 'Protect your focus blocks', body: "Focused work for 90 uninterrupted minutes produces more than 4 hours of distracted work. Guard your focus time like money — because it's more valuable. Turn off notifications. Close tabs. Work." }
+        ],
+        quiz: {
+          q: "What is the key difference between 'urgent' and 'important'?",
+          options: ['They mean the same thing', 'Urgent = demands attention now; Important = shapes your future', 'Important tasks are always urgent', "Urgent tasks don't need doing"],
+          correct: 1
+        }
+      },
+      // 7 — Kindness & Character
+      {
+        steps: [
+          { title: 'Kindness is not weakness', body: "Kindness requires more strength than aggression. Choosing to be patient, generous, or gentle — especially when you don't have to be — is one of the hardest things a person can do. It is never a sign of weakness." },
+          { title: 'Integrity has a simple test', body: "Would you be comfortable if everyone could see exactly what you're doing and why? If yes, act. If not, reconsider. That discomfort is your character speaking — it's worth listening to." },
+          { title: 'Empathy in action', body: "Seeing someone struggling and doing something about it — even something small — is where character becomes real. It costs less than you think and means more than you know." },
+          { title: 'You become what you repeatedly do', body: "Character isn't a trait you either have or don't. It's built through thousands of small choices. Every time you choose the harder, better thing, you become a little more of that person." }
+        ],
+        quiz: {
+          q: 'What is the simple test for integrity?',
+          options: ['Doing what your friends do', 'Being comfortable if everyone could see your actions and reasons', "Getting caught never means it was wrong", 'Doing the easiest thing always'],
+          correct: 1
+        }
+      }
+    ];
+
+    // ─────────────────────────────────────────────
+    // RENDER SUBJECT CARDS  (P0-1: cards open lessons)
+    // ─────────────────────────────────────────────
+    const grid = document.getElementById('subjectsGrid');
+    subjects.forEach((s, i) => {
+      const card = document.createElement('article');
+      card.className = 'subject-card reveal';
+      if (i % 2 === 1) card.classList.add('reveal--delay');
+      card.style.setProperty('--card-accent', s.accent);
+      card.style.setProperty('--card-accent-light', s.accentLight);
+      card.setAttribute('role', 'button');
+      card.setAttribute('tabindex', '0');
+      card.setAttribute('aria-label', `Start ${s.title} lesson`);
+      card.innerHTML = `
+        <div class="subject-card__emoji">${s.emoji}</div>
+        <h3 class="subject-card__title">${s.title}</h3>
+        <p class="subject-card__desc">${s.desc}</p>
+        <span class="subject-card__confidence">⭐ Builds ${s.confidence}</span>
+        <span class="subject-card__start">Start lesson →</span>
+      `;
+      card.addEventListener('click', () => openLesson(i));
+      card.addEventListener('keydown', e => { if (e.key === 'Enter' || e.key === ' ') openLesson(i); });
+      grid.appendChild(card);
+    });
+
+    // ─────────────────────────────────────────────
+    // LESSON MODAL  (P0-2: full lessons with quizzes)
+    // ─────────────────────────────────────────────
+    function openLesson(index) {
+      const s = subjects[index];
+      const d = lessonData[index];
+
+      document.getElementById('lessonEmoji').textContent = s.emoji;
+      document.getElementById('lessonModalTitle').textContent = s.title;
+
+      // Build steps
+      document.getElementById('lessonSteps').innerHTML = d.steps.map((step, i) => `
+        <div class="lesson-step">
+          <div class="lesson-step__num">${i + 1}</div>
+          <div class="lesson-step__content">
+            <h4>${step.title}</h4>
+            <p>${step.body}</p>
+          </div>
+        </div>
+      `).join('');
+
+      // Build quiz
+      document.getElementById('lessonQuiz').innerHTML = `
+        <div class="lesson-quiz__inner">
+          <h3 class="lesson-quiz__heading">Quick check ⚡</h3>
+          <p class="lesson-quiz__q">${d.quiz.q}</p>
+          <div class="quiz-opts">
+            ${d.quiz.options.map((opt, i) =>
+              `<button class="quiz-opt" data-idx="${i}" data-correct="${d.quiz.correct}" data-lesson="${index}">${opt}</button>`
+            ).join('')}
+          </div>
+          <div class="quiz-feedback" id="quizFeedback" role="alert"></div>
+        </div>
+      `;
+
+      // Wire up quiz buttons
+      document.querySelectorAll('.quiz-opt').forEach(btn => {
+        btn.addEventListener('click', () => {
+          const selected = parseInt(btn.dataset.idx);
+          const correct = parseInt(btn.dataset.correct);
+          const lessonIdx = parseInt(btn.dataset.lesson);
+          handleQuizAnswer(selected, correct, lessonIdx);
+        });
+      });
+
+      // Reset state
+      document.getElementById('lessonContent').style.display = 'block';
+      document.getElementById('lessonDone').style.display = 'none';
+
+      // Open
+      document.getElementById('lessonOverlay').classList.add('open');
+      document.body.style.overflow = 'hidden';
+      document.getElementById('lessonClose').focus();
+    }
+
+    function handleQuizAnswer(selected, correct, lessonIdx) {
+      const opts = document.querySelectorAll('.quiz-opt');
+      const feedback = document.getElementById('quizFeedback');
+      opts.forEach(o => { o.disabled = true; });
+      opts[correct].classList.add('correct');
+
+      if (selected === correct) {
+        opts[selected].classList.add('correct');
+        feedback.textContent = '✅ Correct!';
+        feedback.className = 'quiz-feedback show correct';
+      } else {
+        opts[selected].classList.add('wrong');
+        feedback.innerHTML = `❌ Not quite — the answer is: <strong>${lessonData[lessonIdx].quiz.options[correct]}</strong>`;
+        feedback.className = 'quiz-feedback show wrong';
+      }
+
+      setTimeout(() => {
+        document.getElementById('lessonContent').style.display = 'none';
+        const done = document.getElementById('lessonDone');
+        document.getElementById('lessonDoneMsg').textContent =
+          `You've completed the ${subjects[lessonIdx].title} lesson. Pick another skill to keep going.`;
+        done.style.display = 'flex';
+      }, 1800);
+    }
+
+    function closeLessonModal() {
+      document.getElementById('lessonOverlay').classList.remove('open');
+      document.body.style.overflow = '';
+    }
+
+    // Hero card lesson trigger
+    document.querySelectorAll('[data-open-lesson]').forEach(btn => {
+      btn.addEventListener('click', () => openLesson(parseInt(btn.dataset.openLesson)));
+    });
+
+    // Close modal — overlay click, button, Escape
+    document.getElementById('lessonOverlay').addEventListener('click', function(e) {
+      if (e.target === this) closeLessonModal();
+    });
+    document.getElementById('lessonClose').addEventListener('click', closeLessonModal);
+    document.addEventListener('keydown', e => {
+      if (e.key === 'Escape' && document.getElementById('lessonOverlay').classList.contains('open')) {
+        closeLessonModal();
+      }
+    });
+
+    // ─────────────────────────────────────────────
+    // SCROLL REVEAL
+    // ─────────────────────────────────────────────
+    const revealEls = document.querySelectorAll('.reveal');
+    const observer = new IntersectionObserver(
+      entries => entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('visible');
+          observer.unobserve(entry.target);
+        }
+      }),
+      { threshold: 0.1, rootMargin: '0px 0px -40px 0px' }
+    );
+    revealEls.forEach(el => observer.observe(el));
+
+    // ─────────────────────────────────────────────
+    // NAV SCROLL + MOBILE BURGER
+    // ─────────────────────────────────────────────
+    const nav = document.getElementById('nav');
+    window.addEventListener('scroll', () => {
+      nav.classList.toggle('scrolled', window.scrollY > 20);
+    }, { passive: true });
+
+    const burger = document.getElementById('navBurger');
+    burger.addEventListener('click', () => {
+      const isOpen = nav.classList.toggle('open');
+      burger.setAttribute('aria-expanded', isOpen);
+    });
+    document.querySelectorAll('.nav__links a').forEach(link => {
+      link.addEventListener('click', () => {
+        nav.classList.remove('open');
+        burger.setAttribute('aria-expanded', 'false');
+      });
+    });
+
+    // ─────────────────────────────────────────────
+    // CONTACT FORM  (P0-6: Formspree — show success on redirect)
+    // ─────────────────────────────────────────────
+    const contactForm = document.getElementById('contactForm');
+    contactForm.addEventListener('submit', function() {
+      const btn = document.getElementById('formSubmitBtn');
+      btn.textContent = 'Sending…';
+      btn.disabled = true;
+      // Formspree handles the actual submission and redirects back.
+      // For local testing without Formspree, uncomment the next 2 lines:
+      // event.preventDefault();
+      // document.getElementById('formSuccess').classList.add('show');
+    });
+  </script>
+
+
+  <!-- ── CHAT SYSTEM — Q&A + Proposal ── -->
+  <div class="chat-system" id="chatSystem">
+
+    <!-- Q&A Window -->
+    <div class="chat-window" id="chatWindow" role="dialog" aria-label="LifeWise chat assistant" aria-hidden="true">
+      <div class="chat-header">
+        <div class="chat-header__info">
+          <div class="chat-header__avatar">🌿</div>
+          <div>
+            <strong>LifeWise Assistant</strong>
+            <span>Ask anything about our lessons</span>
+          </div>
+        </div>
+        <button class="chat-close" id="chatClose" aria-label="Close chat">✕</button>
+      </div>
+      <div class="chat-messages" id="chatMessages">
+        <div class="chat-msg chat-msg--bot">
+          <p>Hi! I am the LifeWise assistant. Ask me anything — about our subjects, how lessons work, or who built this.</p>
+        </div>
+      </div>
+      <div class="chat-typing" id="chatTyping" aria-live="polite">
+        <div class="chat-typing__dots"><span></span><span></span><span></span></div>
+      </div>
+      <div class="chat-input-area">
+        <input type="text" id="chatInput" placeholder="Type your question…" autocomplete="off" aria-label="Chat message">
+        <button id="chatSend" aria-label="Send">→</button>
+      </div>
+    </div>
+
+    <!-- Proposal Window -->
+    <div class="proposal-window" id="proposalWindow" role="dialog" aria-label="Get a proposal" aria-hidden="true">
+      <div class="proposal-header">
+        <div class="chat-header__info">
+          <div class="proposal-header__avatar">📋</div>
+          <div>
+            <strong>Get a Proposal</strong>
+            <span>6 quick questions — tailored to you</span>
+          </div>
+        </div>
+        <button class="chat-close" id="proposalClose" aria-label="Close proposal">✕</button>
+      </div>
+      <div class="proposal-progress">
+        <div class="proposal-progress__bar">
+          <div class="proposal-progress__fill" id="proposalFill"></div>
+        </div>
+        <span class="proposal-progress__label" id="proposalStepLabel">Step 0 of 6</span>
+      </div>
+      <div class="chat-messages" id="proposalMessages"></div>
+      <div class="chat-typing" id="proposalTyping" aria-live="polite">
+        <div class="chat-typing__dots"><span></span><span></span><span></span></div>
+      </div>
+      <div class="chat-input-area">
+        <input type="text" id="proposalInput" placeholder="Type your answer…" autocomplete="off" aria-label="Your answer">
+        <button id="proposalSend" aria-label="Send">→</button>
+      </div>
+    </div>
+
+    <!-- Launchers -->
+    <div class="chat-launchers" id="chatLaunchers">
+      <button class="chat-launcher chat-launcher--proposal" id="launcherProposal">
+        <span class="chat-launcher__icon">📋</span>
+        <span class="chat-launcher__label">Get Proposal</span>
+      </button>
+      <button class="chat-launcher chat-launcher--qa" id="launcherQA">
+        <span class="chat-launcher__icon">🌿</span>
+        <span class="chat-launcher__label">Ask me anything</span>
+      </button>
+    </div>
+
+  </div>
+
+  <script>
+  // ─────────────────────────────────────────────
+  // CHAT SYSTEM — Q&A + Proposal intake
+  // ─────────────────────────────────────────────
+  (function () {
+    var launchers    = document.getElementById('chatLaunchers');
+    var launcherQA   = document.getElementById('launcherQA');
+    var launcherProp = document.getElementById('launcherProposal');
+
+    var qaWindow   = document.getElementById('chatWindow');
+    var qaClose    = document.getElementById('chatClose');
+    var qaMessages = document.getElementById('chatMessages');
+    var qaTyping   = document.getElementById('chatTyping');
+    var qaInput    = document.getElementById('chatInput');
+    var qaSend     = document.getElementById('chatSend');
+
+    var propWindow   = document.getElementById('proposalWindow');
+    var propClose    = document.getElementById('proposalClose');
+    var propMessages = document.getElementById('proposalMessages');
+    var propTyping   = document.getElementById('proposalTyping');
+    var propInput    = document.getElementById('proposalInput');
+    var propSend     = document.getElementById('proposalSend');
+    var propFill     = document.getElementById('proposalFill');
+    var propLabel    = document.getElementById('proposalStepLabel');
+
+    var activeWidget = null;
+
+    // ── open / close ──────────────────────────────────────────
+    function openWidget(which) {
+      activeWidget = which;
+      launchers.classList.add('hidden');
+      if (which === 'qa') {
+        qaWindow.classList.add('open');
+        qaWindow.setAttribute('aria-hidden', 'false');
+        qaInput.focus();
+      } else {
+        propWindow.classList.add('open');
+        propWindow.setAttribute('aria-hidden', 'false');
+        if (!propStarted) { startIntake(); }
+        else if (!propWaiting && !propComplete) { propInput.focus(); }
+      }
+    }
+
+    function closeWidget() {
+      if (activeWidget === 'qa') {
+        qaWindow.classList.remove('open');
+        qaWindow.setAttribute('aria-hidden', 'true');
+      } else if (activeWidget === 'proposal') {
+        propWindow.classList.remove('open');
+        propWindow.setAttribute('aria-hidden', 'true');
+      }
+      activeWidget = null;
+      launchers.classList.remove('hidden');
+    }
+
+    launcherQA.addEventListener('click',   function () { openWidget('qa'); });
+    launcherProp.addEventListener('click', function () { openWidget('proposal'); });
+    qaClose.addEventListener('click',   closeWidget);
+    propClose.addEventListener('click', closeWidget);
+    document.addEventListener('keydown', function (e) {
+      if (e.key === 'Escape' && activeWidget) closeWidget();
+    });
+
+    // ── Q&A ───────────────────────────────────────────────────
+    var qaHistory = [];
+    var qaWaiting = false;
+
+    function sendQA() {
+      var text = qaInput.value.trim();
+      if (!text || qaWaiting) return;
+      qaInput.value = '';
+      appendMsg(qaMessages, 'user', text);
+      qaHistory.push({ role: 'user', content: text });
+
+      qaWaiting = true;
+      qaInput.disabled = true;
+      qaSend.disabled  = true;
+      qaTyping.classList.add('show');
+      scrollDown(qaMessages);
+
+      fetch('/api/chat', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({ messages: qaHistory })
+      })
+      .then(function (r) { return r.json(); })
+      .then(function (d) {
+        var reply = d.reply || "I am not sure — try the contact form below.";
+        qaHistory.push({ role: 'assistant', content: reply });
+        qaTyping.classList.remove('show');
+        appendMsg(qaMessages, 'bot', reply);
+      })
+      .catch(function () {
+        qaTyping.classList.remove('show');
+        appendMsg(qaMessages, 'bot', "Something went wrong. Please try the contact form below.");
+      })
+      .finally(function () {
+        qaWaiting = false;
+        qaInput.disabled = false;
+        qaSend.disabled  = false;
+        qaInput.focus();
+        scrollDown(qaMessages);
+      });
+    }
+
+    qaSend.addEventListener('click', sendQA);
+    qaInput.addEventListener('keydown', function (e) {
+      if (e.key === 'Enter' && !e.shiftKey) { e.preventDefault(); sendQA(); }
+    });
+
+    // ── Proposal ──────────────────────────────────────────────
+    var propHistory  = [];
+    var propWaiting  = false;
+    var propStarted  = false;
+    var propComplete = false;
+
+    function updateProgress(step) {
+      propFill.style.width = Math.round((step / 6) * 100) + '%';
+      propLabel.textContent = 'Step ' + step + ' of 6';
+    }
+
+    function startIntake() {
+      propStarted = true;
+      propWaiting = true;
+      propInput.disabled = true;
+      propSend.disabled  = true;
+      propTyping.classList.add('show');
+      propHistory.push({ role: 'user', content: "I'd like to get a proposal." });
+
+      fetch('/api/chat', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({ messages: propHistory })
+      })
+      .then(function (r) { return r.json(); })
+      .then(handlePropResponse)
+      .catch(function () {
+        propTyping.classList.remove('show');
+        appendMsg(propMessages, 'bot', "Something went wrong starting the intake. Please close and try again.");
+        propWaiting = false;
+        propInput.disabled = false;
+        propSend.disabled  = false;
+      });
+    }
+
+    function sendProposal() {
+      var text = propInput.value.trim();
+      if (!text || propWaiting || propComplete) return;
+      propInput.value = '';
+      appendMsg(propMessages, 'user', text);
+      propHistory.push({ role: 'user', content: text });
+
+      propWaiting = true;
+      propInput.disabled = true;
+      propSend.disabled  = true;
+      propTyping.classList.add('show');
+      scrollDown(propMessages);
+
+      fetch('/api/chat', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({ messages: propHistory })
+      })
+      .then(function (r) { return r.json(); })
+      .then(handlePropResponse)
+      .catch(function () {
+        propTyping.classList.remove('show');
+        appendMsg(propMessages, 'bot', "Something went wrong. Please try again.");
+        propWaiting = false;
+        propInput.disabled = false;
+        propSend.disabled  = false;
+        propInput.focus();
+      });
+    }
+
+    function handlePropResponse(data) {
+      var reply = data.reply || "I am not sure — try the contact form on this page.";
+      propHistory.push({ role: 'assistant', content: reply });
+      propTyping.classList.remove('show');
+      appendMsg(propMessages, 'bot', reply);
+
+      if (data.intake_step) { updateProgress(data.intake_step); }
+
+      if (data.intake_complete) {
+        propComplete = true;
+        propFill.style.width = '100%';
+        propLabel.textContent = 'Complete ✓';
+        propInput.disabled = true;
+        propSend.disabled  = true;
+        propInput.placeholder = 'Proposal submitted — check your inbox!';
+        fetch('/api/generate-proposal', {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify({ intake_data: data.intake_data, conversation: propHistory })
+        }).catch(function (e) { console.error('[proposal]', e); });
+      } else {
+        propWaiting = false;
+        propInput.disabled = false;
+        propSend.disabled  = false;
+        propInput.focus();
+      }
+      scrollDown(propMessages);
+    }
+
+    propSend.addEventListener('click', sendProposal);
+    propInput.addEventListener('keydown', function (e) {
+      if (e.key === 'Enter' && !e.shiftKey) { e.preventDefault(); sendProposal(); }
+    });
+
+    // ── Helpers ───────────────────────────────────────────────
+    function appendMsg(container, who, text) {
+      var wrap = document.createElement('div');
+      wrap.className = 'chat-msg chat-msg--' + who;
+      var p = document.createElement('p');
+      p.textContent = text;
+      wrap.appendChild(p);
+      container.appendChild(wrap);
+      scrollDown(container);
+    }
+
+    function scrollDown(el) { el.scrollTop = el.scrollHeight; }
+
+  }());
+  </script>
+
+</body>
+</html>
